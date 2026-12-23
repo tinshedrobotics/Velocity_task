@@ -5,7 +5,6 @@
 
 import gymnasium as gym
 
-from . import agents
 
 ##
 # Register Gym environments.
@@ -13,13 +12,12 @@ from . import agents
 
 
 gym.register(
-    id="VelocityTask-Velocity-G1",
+    id="VelocityTask-Velocity-Rough-G1-29DoF",
     entry_point="isaaclab.envs:ManagerBasedRLEnv",
     disable_env_checker=True,
     kwargs={
-        "env_cfg_entry_point": f"{__name__}.env_cfg:VelocityEnvCfg",
+        "env_cfg_entry_point": f"{__name__}.rough_env_cfg:G1RoughTeacherEnvCfgv1",
+        "rsl_rl_cfg_entry_point": "isaaclab_tasks.core.velocity.config.g1.agents.rsl_rl_ppo_cfg:G1RoughTeacherPPORunnerCfg",
         "default_agent": "rsl_rl",
-        "rsl_rl_cfg_entry_point": f"{agents.__name__}.rsl_rl_ppo_cfg:PPORunnerCfg",
-        "rsl_rl_distillation_cfg_entry_point": f"{agents.__name__}.rsl_rl_distillation_cfg:DistillationRunnerCfg",
     },
 )
