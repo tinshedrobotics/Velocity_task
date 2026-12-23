@@ -20,9 +20,11 @@ from isaaclab.managers import SceneEntityCfg
 from isaaclab.utils import configclass, replace
 from isaaclab.sensors import ContactSensorCfg, RayCasterCfg, patterns
 
-from isaaclab_tasks.core.velocity.config.g1.flat_env_cfg import G1FlatEnvCfg
-from isaaclab_tasks.core.velocity.config.g1.rough_env_cfg import G1RoughTeacherEnvCfg
-from isaaclab_tasks.core.velocity.config.g1.rough_env_cfg import get_action_parameters
+from isaaclab_tasks.core.velocity.config.g1.rough_env_cfg import (
+    G1DepthStudentSceneCfg,
+    G1RoughTeacherEnvCfg,
+    G1StudentObservationsCfg,
+)
 
 from velocity_task.assets.robots.unitree import UNITREE_G1_29DOF_Physx_CFG
 from ... import mdp
@@ -49,33 +51,13 @@ class G1RoughTeacherEnvCfgv1(G1RoughTeacherEnvCfg):
 
         self.events.asset_parameters = None
 
+        self.rewards.pelvis_height.params["target_height"] = 0.74
         self.rewards.joint_deviation_fingers = None
         self.rewards.feet_air_time.weight = 0.25
         self.rewards.feet_air_time.params["overstay_scale"] = 4.0
         self.rewards.feet_support_edge.params["sole_size"] = (0.20, 0.07, 0.019)
         self.rewards.feet_support_edge.params["sole_offset"] = (0.045, 0.0, -0.0255)
         self.rewards.joint_deviation_arms.params["asset_cfg"].joint_names = [".*_shoulder_.*_joint", ".*_elbow_joint"]
-        self.rewards.stance_knee_flexion = RewTerm(
-            func=mdp.stance_knee_flexion_l2,
-            weight=0.0,
-            params={
-                "command_name": "base_velocity",
-                "max_flexion": 0.25,
-                "contact_delay": 0.08,
-                "terrain_radius": 0.35,
-                "relief_range": (0.02, 0.12),
-                "standing_scale": 0.25,
-                "standing_max_flexion": 0.3,
-                "terrain_cfg": SceneEntityCfg("height_scanner"),
-                "asset_cfg": SceneEntityCfg(
-                    "robot", joint_names=["left_knee_joint", "right_knee_joint"], preserve_order=True
-                ),
-                "sensor_cfg": SceneEntityCfg(
-                    "contact_forces", body_names=["left_ankle_roll_link", "right_ankle_roll_link"],
-                    preserve_order=True
-                ),
-            },
-        )
         self.rewards.stand_still = RewTerm(
             func=mdp.stand_wo_ang_still_joint_deviation_l1,
             weight=-1.0,
@@ -92,11 +74,9 @@ class G1RoughTeacherEnvCfgv1(G1RoughTeacherEnvCfg):
             params={"sensor_cfg": SceneEntityCfg("contact_forces", body_names=["^(?!.*_ankle_roll_link).*"]), "threshold": 1.0},
         )
 
-        self.curriculum.stance_knee = CurrTerm(
-            func=mdp.modify_term_cfg,
-            params={
-                "address": "rewards.stance_knee_flexion.weight",
-                "modify_fn": mdp.set_value_linearly,
-                "modify_params": {"initial_value": 0.0, "final_value": -1.0, "start_step": 24000, "end_step": 72000},
-            },
-        )
+
+@configclass
+class G1RoughDepthStudentEnvCfgv1(G1RoughTeacherEnvCfgv1):
+
+    scene: G1DepthStudentSceneCfg = G1DepthStudentSceneCfg(num_envs=4096, env_spacing=2.5)
+    observations: G1StudentObservationsCfg = G1StudentObservationsCfg()
