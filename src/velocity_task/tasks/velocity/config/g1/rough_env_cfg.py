@@ -55,9 +55,11 @@ class G1RoughTeacherEnvCfgv1(G1RoughTeacherEnvCfg):
 
         self.events.asset_parameters = None
 
-        self.rewards.pelvis_height.params["target_height"] = 0.7
+        self.rewards.pelvis_height.params["target_height"] = 0.76
+        self.rewards.pelvis_height.weight = -30
         self.rewards.joint_deviation_fingers = None
         self.rewards.feet_air_time.weight = 0.25
+        self.rewards.feet_support_edge.weight = -15.0
         self.rewards.feet_support_edge.params["sole_size"] = (0.20, 0.07, 0.019)
         self.rewards.feet_support_edge.params["sole_offset"] = (0.045, 0.0, -0.0255)
         self.rewards.joint_deviation_arms.params["asset_cfg"].joint_names = [".*_shoulder_.*_joint", ".*_elbow_joint"]
