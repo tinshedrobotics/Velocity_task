@@ -55,7 +55,7 @@ class G1RoughTeacherEnvCfgv1(G1RoughTeacherEnvCfg):
 
         self.events.asset_parameters = None
 
-        self.rewards.pelvis_height.params["target_height"] = 0.74
+        self.rewards.pelvis_height.params["target_height"] = 0.7
         self.rewards.joint_deviation_fingers = None
         self.rewards.feet_air_time.weight = 0.25
         self.rewards.feet_support_edge.params["sole_size"] = (0.20, 0.07, 0.019)
