@@ -1,0 +1,331 @@
+[INFO]: Node context initialized: VelocityTask-Velocity-Rough-G1-Depth-Student
+[DEBUG]: while tracing for VelocityTask-Velocity-Rough-G1-Depth-Student detected method_descriptor or builtin_function_or_method view but failed to find equivalent torch function. downstream _rewrite_method_descriptors should handle this by converting to call_method
+[DEBUG]: while tracing for VelocityTask-Velocity-Rough-G1-Depth-Student detected method_descriptor or builtin_function_or_method expand but failed to find equivalent torch function. downstream _rewrite_method_descriptors should handle this by converting to call_method
+[DEBUG]: while tracing for VelocityTask-Velocity-Rough-G1-Depth-Student detected method_descriptor or builtin_function_or_method view but failed to find equivalent torch function. downstream _rewrite_method_descriptors should handle this by converting to call_method
+[DEBUG]: while tracing for VelocityTask-Velocity-Rough-G1-Depth-Student detected method_descriptor or builtin_function_or_method view but failed to find equivalent torch function. downstream _rewrite_method_descriptors should handle this by converting to call_method
+[DEBUG]: while tracing for VelocityTask-Velocity-Rough-G1-Depth-Student detected method_descriptor or builtin_function_or_method view but failed to find equivalent torch function. downstream _rewrite_method_descriptors should handle this by converting to call_method
+[DEBUG]: while tracing for VelocityTask-Velocity-Rough-G1-Depth-Student detected method_descriptor or builtin_function_or_method view but failed to find equivalent torch function. downstream _rewrite_method_descriptors should handle this by converting to call_method
+[DEBUG]: while tracing for VelocityTask-Velocity-Rough-G1-Depth-Student detected method_descriptor or builtin_function_or_method view but failed to find equivalent torch function. downstream _rewrite_method_descriptors should handle this by converting to call_method
+[DEBUG]: while tracing for VelocityTask-Velocity-Rough-G1-Depth-Student detected method_descriptor or builtin_function_or_method view but failed to find equivalent torch function. downstream _rewrite_method_descriptors should handle this by converting to call_method
+[DEBUG]: while tracing for VelocityTask-Velocity-Rough-G1-Depth-Student detected method_descriptor or builtin_function_or_method linear but failed to find equivalent torch function. downstream _rewrite_method_descriptors should handle this by converting to call_method
+[DEBUG]: while tracing for VelocityTask-Velocity-Rough-G1-Depth-Student detected method_descriptor or builtin_function_or_method linear but failed to find equivalent torch function. downstream _rewrite_method_descriptors should handle this by converting to call_method
+[DEBUG]: while tracing for VelocityTask-Velocity-Rough-G1-Depth-Student detected method_descriptor or builtin_function_or_method linear but failed to find equivalent torch function. downstream _rewrite_method_descriptors should handle this by converting to call_method
+[DEBUG]: while tracing for VelocityTask-Velocity-Rough-G1-Depth-Student detected method_descriptor or builtin_function_or_method linear but failed to find equivalent torch function. downstream _rewrite_method_descriptors should handle this by converting to call_method
+[DEBUG]: while tracing for VelocityTask-Velocity-Rough-G1-Depth-Student detected method_descriptor or builtin_function_or_method stride but failed to find equivalent torch function. downstream _rewrite_method_descriptors should handle this by converting to call_method
+[DEBUG]: while tracing for VelocityTask-Velocity-Rough-G1-Depth-Student detected method_descriptor or builtin_function_or_method data_ptr but failed to find equivalent torch function. downstream _rewrite_method_descriptors should handle this by converting to call_method
+[DEBUG]: while tracing for VelocityTask-Velocity-Rough-G1-Depth-Student detected method_descriptor or builtin_function_or_method untyped_storage but failed to find equivalent torch function. downstream _rewrite_method_descriptors should handle this by converting to call_method
+[INFO]: Adding 15 state outputs: ['h_proprio_history_base_ang_vel', 'h_proprio_history_base_ang_vel_num_pushes', 'h_proprio_history_projected_gravity', 'h_proprio_history_projected_gravity_num_pushes', 'h_proprio_history_velocity_commands', 'h_proprio_history_velocity_commands_num_pushes', 'h_proprio_history_joint_pos', 'h_proprio_history_joint_pos_num_pushes', 'h_proprio_history_joint_vel', 'h_proprio_history_joint_vel_num_pushes', 'last_action', 'h_proprio_history_actions', 'h_proprio_history_actions_num_pushes', 'frames_depth_depth', 'frames_depth_depth_num_pushes']
+[DEBUG]: Rewrote 108 aten OpOverload node(s) to high-level equivalents: ['unsqueeze', 'slice', 'cat', 'eq', 'view', 'where', 'add', 'view', 'clone', 'slice', 'cross', 'mul', 'slice', 'mul', 'sub', 'cross', 'add', 'unsqueeze', 'slice', 'cat', 'eq', 'view', 'where', 'add', 'view', 'clone', 'unsqueeze', 'slice', 'cat', 'eq', 'view', 'where', 'add', 'view', 'clone', 'sub', 'unsqueeze', 'slice', 'cat', 'eq', 'view', 'where', 'add', 'view', 'clone', 'sub', 'unsqueeze', 'slice', 'cat', 'eq', 'view', 'where', 'add', 'view', 'clone', 'unsqueeze', 'slice', 'cat', 'eq', 'view', 'where', 'add', 'view', 'clone', 'cat', 'permute', 'unsqueeze', 'slice', 'cat', 'eq', 'view', 'where', 'add', 'view', 'clone', 'clone', 'nan_to_num', 'flip', 'clip', 'mul', 'conv2d', 'relu', 'conv2d', 'relu', 'conv2d', 'relu', 'view', 'cat', 'cat', 'sub', 'div', 'cat', 'linear', 'elu', 'linear', 'elu', 'linear', 'elu', 'linear', 'view', 'view', 'index_put', 'view', 'empty_strided', 'mul', 'empty_strided', 'add', 'clone']
+[DEBUG]: Compiled graph module for VelocityTask-Velocity-Rough-G1-Depth-Student:
+graph():
+    %_leapp_lifted_0 : [num_users=2] = get_attr[target=_leapp_lifted_0]
+    %_leapp_lifted_1 : [num_users=1] = get_attr[target=_leapp_lifted_1]
+    %_leapp_lifted_2 : [num_users=1] = get_attr[target=_leapp_lifted_2]
+    %_leapp_lifted_3 : [num_users=1] = get_attr[target=_leapp_lifted_3]
+    %_leapp_lifted_4 : [num_users=1] = get_attr[target=_leapp_lifted_4]
+    %_leapp_lifted_5 : [num_users=1] = get_attr[target=_leapp_lifted_5]
+    %_leapp_lifted_6 : [num_users=1] = get_attr[target=_leapp_lifted_6]
+    %_leapp_lifted_7 : [num_users=1] = get_attr[target=_leapp_lifted_7]
+    %_leapp_lifted_8 : [num_users=1] = get_attr[target=_leapp_lifted_8]
+    %_leapp_lifted_9 : [num_users=1] = get_attr[target=_leapp_lifted_9]
+    %_leapp_lifted_10 : [num_users=1] = get_attr[target=_leapp_lifted_10]
+    %_leapp_lifted_11 : [num_users=1] = get_attr[target=_leapp_lifted_11]
+    %_leapp_lifted_12 : [num_users=1] = get_attr[target=_leapp_lifted_12]
+    %_leapp_lifted_13 : [num_users=1] = get_attr[target=_leapp_lifted_13]
+    %_leapp_lifted_14 : [num_users=1] = get_attr[target=_leapp_lifted_14]
+    %_leapp_lifted_15 : [num_users=1] = get_attr[target=_leapp_lifted_15]
+    %_leapp_lifted_16 : [num_users=1] = get_attr[target=_leapp_lifted_16]
+    %_leapp_lifted_17 : [num_users=1] = get_attr[target=_leapp_lifted_17]
+    %_leapp_lifted_18 : [num_users=1] = get_attr[target=_leapp_lifted_18]
+    %_leapp_lifted_19 : [num_users=1] = get_attr[target=_leapp_lifted_19]
+    %_leapp_lifted_20 : [num_users=1] = get_attr[target=_leapp_lifted_20]
+    %_leapp_lifted_21 : [num_users=1] = get_attr[target=_leapp_lifted_21]
+    %_leapp_lifted_22 : [num_users=1] = get_attr[target=_leapp_lifted_22]
+    %_leapp_lifted_23 : [num_users=1] = get_attr[target=_leapp_lifted_23]
+    %input_21 : [num_users=1] = placeholder[target=input_0]
+    %input_22 : [num_users=1] = placeholder[target=input_1]
+    %input_23 : [num_users=2] = placeholder[target=input_2]
+    %input_24 : [num_users=2] = placeholder[target=input_3]
+    %input_25 : [num_users=1] = placeholder[target=input_4]
+    %input_26 : [num_users=2] = placeholder[target=input_5]
+    %input_27 : [num_users=1] = placeholder[target=input_6]
+    %input_28 : [num_users=1] = placeholder[target=input_7]
+    %input_29 : [num_users=2] = placeholder[target=input_8]
+    %input_30 : [num_users=1] = placeholder[target=input_9]
+    %input_31 : [num_users=1] = placeholder[target=input_10]
+    %input_32 : [num_users=2] = placeholder[target=input_11]
+    %input_33 : [num_users=1] = placeholder[target=input_12]
+    %input_34 : [num_users=1] = placeholder[target=input_13]
+    %input_35 : [num_users=2] = placeholder[target=input_14]
+    %input_36 : [num_users=3] = placeholder[target=input_15]
+    %input_37 : [num_users=1] = placeholder[target=input_16]
+    %input_38 : [num_users=2] = placeholder[target=input_17]
+    %input_39 : [num_users=1] = placeholder[target=input_18]
+    %input_40 : [num_users=1] = placeholder[target=input_19]
+    %input_41 : [num_users=2] = placeholder[target=input_20]
+    %unsqueeze_7 : [num_users=2] = call_function[target=torch.unsqueeze](args = (%input_21, 1), kwargs = {})
+    %slice_1 : [num_users=1] = call_function[target=leapp.leapp_graph.aten_rewrites._slice_with_narrow](args = (%input_22, 1, 1, 5, False), kwargs = {})
+    %cat_11 : [num_users=1] = call_function[target=torch.cat](args = ([%slice_1, %unsqueeze_7], 1), kwargs = {})
+    %eq_7 : [num_users=1] = call_function[target=torch.eq](args = (%input_23, 0), kwargs = {})
+    %view_7 : [num_users=1] = call_method[target=view](args = (%eq_7, [1, 1, 1]), kwargs = {})
+    %where_7 : [num_users=2] = call_function[target=torch.where](args = (%view_7, %unsqueeze_7, %cat_11), kwargs = {})
+    %add_9 : [num_users=1] = call_function[target=torch.add](args = (%input_23, 1), kwargs = {})
+    %view_8 : [num_users=1] = call_method[target=view](args = (%where_7, [1, 15]), kwargs = {})
+    %clone_9 : [num_users=1] = call_function[target=torch.clone](args = (%view_8,), kwargs = {})
+    %slice_2 : [num_users=2] = call_function[target=leapp.leapp_graph.aten_rewrites._slice_with_narrow](args = (%input_24, 1, 0, 3, False), kwargs = {})
+    %cross_2 : [num_users=1] = call_function[target=torch.cross](args = (%slice_2, %_leapp_lifted_0, -1), kwargs = {})
+    %mul_4 : [num_users=2] = call_function[target=torch.mul](args = (%cross_2, 2), kwargs = {})
+    %slice_3 : [num_users=1] = call_function[target=leapp.leapp_graph.aten_rewrites._slice_with_narrow](args = (%input_24, 1, 3, 4, False), kwargs = {})
+    %mul_5 : [num_users=1] = call_function[target=torch.mul](args = (%slice_3, %mul_4), kwargs = {})
+    %sub_4 : [num_users=1] = call_function[target=torch.sub](args = (%_leapp_lifted_0, %mul_5), kwargs = {})
+    %cross_3 : [num_users=1] = call_function[target=torch.cross](args = (%slice_2, %mul_4, -1), kwargs = {})
+    %add_10 : [num_users=1] = call_function[target=torch.add](args = (%sub_4, %cross_3), kwargs = {})
+    %unsqueeze_8 : [num_users=2] = call_function[target=torch.unsqueeze](args = (%add_10, 1), kwargs = {})
+    %slice_4 : [num_users=1] = call_function[target=leapp.leapp_graph.aten_rewrites._slice_with_narrow](args = (%input_25, 1, 1, 5, False), kwargs = {})
+    %cat_12 : [num_users=1] = call_function[target=torch.cat](args = ([%slice_4, %unsqueeze_8], 1), kwargs = {})
+    %eq_8 : [num_users=1] = call_function[target=torch.eq](args = (%input_26, 0), kwargs = {})
+    %view_9 : [num_users=1] = call_method[target=view](args = (%eq_8, [1, 1, 1]), kwargs = {})
+    %where_8 : [num_users=2] = call_function[target=torch.where](args = (%view_9, %unsqueeze_8, %cat_12), kwargs = {})
+    %add_11 : [num_users=1] = call_function[target=torch.add](args = (%input_26, 1), kwargs = {})
+    %view_10 : [num_users=1] = call_method[target=view](args = (%where_8, [1, 15]), kwargs = {})
+    %clone_10 : [num_users=1] = call_function[target=torch.clone](args = (%view_10,), kwargs = {})
+    %unsqueeze_9 : [num_users=2] = call_function[target=torch.unsqueeze](args = (%input_27, 1), kwargs = {})
+    %slice_5 : [num_users=1] = call_function[target=leapp.leapp_graph.aten_rewrites._slice_with_narrow](args = (%input_28, 1, 1, 5, False), kwargs = {})
+    %cat_13 : [num_users=1] = call_function[target=torch.cat](args = ([%slice_5, %unsqueeze_9], 1), kwargs = {})
+    %eq_9 : [num_users=1] = call_function[target=torch.eq](args = (%input_29, 0), kwargs = {})
+    %view_11 : [num_users=1] = call_method[target=view](args = (%eq_9, [1, 1, 1]), kwargs = {})
+    %where_9 : [num_users=2] = call_function[target=torch.where](args = (%view_11, %unsqueeze_9, %cat_13), kwargs = {})
+    %add_12 : [num_users=1] = call_function[target=torch.add](args = (%input_29, 1), kwargs = {})
+    %view_12 : [num_users=1] = call_method[target=view](args = (%where_9, [1, 15]), kwargs = {})
+    %clone_11 : [num_users=1] = call_function[target=torch.clone](args = (%view_12,), kwargs = {})
+    %sub_5 : [num_users=1] = call_function[target=torch.sub](args = (%input_30, %_leapp_lifted_1), kwargs = {})
+    %unsqueeze_10 : [num_users=2] = call_function[target=torch.unsqueeze](args = (%sub_5, 1), kwargs = {})
+    %slice_6 : [num_users=1] = call_function[target=leapp.leapp_graph.aten_rewrites._slice_with_narrow](args = (%input_31, 1, 1, 5, False), kwargs = {})
+    %cat_14 : [num_users=1] = call_function[target=torch.cat](args = ([%slice_6, %unsqueeze_10], 1), kwargs = {})
+    %eq_10 : [num_users=1] = call_function[target=torch.eq](args = (%input_32, 0), kwargs = {})
+    %view_13 : [num_users=1] = call_method[target=view](args = (%eq_10, [1, 1, 1]), kwargs = {})
+    %where_10 : [num_users=2] = call_function[target=torch.where](args = (%view_13, %unsqueeze_10, %cat_14), kwargs = {})
+    %add_13 : [num_users=1] = call_function[target=torch.add](args = (%input_32, 1), kwargs = {})
+    %view_14 : [num_users=1] = call_method[target=view](args = (%where_10, [1, 145]), kwargs = {})
+    %clone_12 : [num_users=1] = call_function[target=torch.clone](args = (%view_14,), kwargs = {})
+    %sub_6 : [num_users=1] = call_function[target=torch.sub](args = (%input_33, %_leapp_lifted_2), kwargs = {})
+    %unsqueeze_11 : [num_users=2] = call_function[target=torch.unsqueeze](args = (%sub_6, 1), kwargs = {})
+    %slice_7 : [num_users=1] = call_function[target=leapp.leapp_graph.aten_rewrites._slice_with_narrow](args = (%input_34, 1, 1, 5, False), kwargs = {})
+    %cat_15 : [num_users=1] = call_function[target=torch.cat](args = ([%slice_7, %unsqueeze_11], 1), kwargs = {})
+    %eq_11 : [num_users=1] = call_function[target=torch.eq](args = (%input_35, 0), kwargs = {})
+    %view_15 : [num_users=1] = call_method[target=view](args = (%eq_11, [1, 1, 1]), kwargs = {})
+    %where_11 : [num_users=2] = call_function[target=torch.where](args = (%view_15, %unsqueeze_11, %cat_15), kwargs = {})
+    %add_14 : [num_users=1] = call_function[target=torch.add](args = (%input_35, 1), kwargs = {})
+    %view_16 : [num_users=1] = call_method[target=view](args = (%where_11, [1, 145]), kwargs = {})
+    %clone_13 : [num_users=1] = call_function[target=torch.clone](args = (%view_16,), kwargs = {})
+    %unsqueeze_12 : [num_users=2] = call_function[target=torch.unsqueeze](args = (%input_36, 1), kwargs = {})
+    %slice_8 : [num_users=1] = call_function[target=leapp.leapp_graph.aten_rewrites._slice_with_narrow](args = (%input_37, 1, 1, 5, False), kwargs = {})
+    %cat_16 : [num_users=1] = call_function[target=torch.cat](args = ([%slice_8, %unsqueeze_12], 1), kwargs = {})
+    %eq_12 : [num_users=1] = call_function[target=torch.eq](args = (%input_38, 0), kwargs = {})
+    %view_17 : [num_users=1] = call_method[target=view](args = (%eq_12, [1, 1, 1]), kwargs = {})
+    %where_12 : [num_users=2] = call_function[target=torch.where](args = (%view_17, %unsqueeze_12, %cat_16), kwargs = {})
+    %add_15 : [num_users=1] = call_function[target=torch.add](args = (%input_38, 1), kwargs = {})
+    %view_18 : [num_users=1] = call_method[target=view](args = (%where_12, [1, 115]), kwargs = {})
+    %clone_14 : [num_users=1] = call_function[target=torch.clone](args = (%view_18,), kwargs = {})
+    %cat_17 : [num_users=1] = call_function[target=torch.cat](args = ([%clone_9, %clone_10, %clone_11, %clone_12, %clone_13, %clone_14], -1), kwargs = {})
+    %permute : [num_users=1] = call_function[target=torch.permute](args = (%input_39, [0, 3, 1, 2]), kwargs = {})
+    %unsqueeze_13 : [num_users=2] = call_function[target=torch.unsqueeze](args = (%permute, 1), kwargs = {})
+    %slice_9 : [num_users=1] = call_function[target=leapp.leapp_graph.aten_rewrites._slice_with_narrow](args = (%input_40, 1, 1, 3, False), kwargs = {})
+    %cat_18 : [num_users=1] = call_function[target=torch.cat](args = ([%slice_9, %unsqueeze_13], 1), kwargs = {})
+    %eq_13 : [num_users=1] = call_function[target=torch.eq](args = (%input_41, 0), kwargs = {})
+    %view_19 : [num_users=1] = call_method[target=view](args = (%eq_13, [1, 1, 1, 1, 1]), kwargs = {})
+    %where_13 : [num_users=2] = call_function[target=torch.where](args = (%view_19, %unsqueeze_13, %cat_18), kwargs = {})
+    %add_16 : [num_users=1] = call_function[target=torch.add](args = (%input_41, 1), kwargs = {})
+    %view_20 : [num_users=1] = call_method[target=view](args = (%where_13, [1, 3, 38, 64]), kwargs = {})
+    %clone_15 : [num_users=1] = call_function[target=torch.clone](args = (%view_20,), kwargs = {})
+    %clone_16 : [num_users=1] = call_function[target=torch.clone](args = (%clone_15,), kwargs = {})
+    %nan_to_num_1 : [num_users=1] = call_function[target=torch.nan_to_num](args = (%clone_16, 3.0, 3.0), kwargs = {})
+    %flip_1 : [num_users=1] = call_function[target=torch.flip](args = (%nan_to_num_1, [-2, -1]), kwargs = {})
+    %clip_1 : [num_users=2] = call_function[target=torch.clip](args = (%flip_1, 0.0, 3.0), kwargs = {})
+    %mul_6 : [num_users=1] = call_function[target=torch.mul](args = (%clip_1, %_leapp_lifted_3), kwargs = {})
+    %copy : [num_users=1] = call_function[target=torch.ops.aten.copy](args = (%clip_1, %mul_6), kwargs = {})
+    %_to_copy : [num_users=1] = call_method[target=to](args = (%cat_17,), kwargs = {dtype: torch.float32, device: cpu, non_blocking: True, copy: True})
+    %_to_copy_1 : [num_users=1] = call_method[target=to](args = (%copy,), kwargs = {dtype: torch.float32, device: cpu, non_blocking: True, copy: True})
+    %conv2d_3 : [num_users=1] = call_function[target=torch.conv2d](args = (%_to_copy_1, %_leapp_lifted_4, %_leapp_lifted_5, [2, 2], [2, 2]), kwargs = {})
+    %relu_3 : [num_users=1] = call_function[target=torch.relu](args = (%conv2d_3,), kwargs = {})
+    %conv2d_4 : [num_users=1] = call_function[target=torch.conv2d](args = (%relu_3, %_leapp_lifted_6, %_leapp_lifted_7, [2, 2], [0, 1]), kwargs = {})
+    %relu_4 : [num_users=1] = call_function[target=torch.relu](args = (%conv2d_4,), kwargs = {})
+    %conv2d_5 : [num_users=1] = call_function[target=torch.conv2d](args = (%relu_4, %_leapp_lifted_8, %_leapp_lifted_9, [2, 2], [0, 1]), kwargs = {})
+    %relu_5 : [num_users=1] = call_function[target=torch.relu](args = (%conv2d_5,), kwargs = {})
+    %view_21 : [num_users=1] = call_method[target=view](args = (%relu_5, [1, 1024]), kwargs = {})
+    %cat_19 : [num_users=1] = call_function[target=torch.cat](args = ([%view_21], -1), kwargs = {})
+    %cat_20 : [num_users=1] = call_function[target=torch.cat](args = ([%_to_copy], -1), kwargs = {})
+    %sub_7 : [num_users=1] = call_function[target=torch.sub](args = (%cat_20, %_leapp_lifted_10), kwargs = {})
+    %div_1 : [num_users=1] = call_function[target=torch.div](args = (%sub_7, %_leapp_lifted_11), kwargs = {})
+    %cat_21 : [num_users=1] = call_function[target=torch.cat](args = ([%div_1, %cat_19], -1), kwargs = {})
+    %linear_4 : [num_users=1] = call_function[target=torch._C._nn.linear](args = (%cat_21, %_leapp_lifted_12, %_leapp_lifted_13), kwargs = {})
+    %elu_3 : [num_users=1] = call_function[target=torch.nn.functional.elu](args = (%linear_4, 1.0), kwargs = {})
+    %linear_5 : [num_users=1] = call_function[target=torch._C._nn.linear](args = (%elu_3, %_leapp_lifted_14, %_leapp_lifted_15), kwargs = {})
+    %elu_4 : [num_users=1] = call_function[target=torch.nn.functional.elu](args = (%linear_5, 1.0), kwargs = {})
+    %linear_6 : [num_users=1] = call_function[target=torch._C._nn.linear](args = (%elu_4, %_leapp_lifted_16, %_leapp_lifted_17), kwargs = {})
+    %elu_5 : [num_users=1] = call_function[target=torch.nn.functional.elu](args = (%linear_6, 1.0), kwargs = {})
+    %linear_7 : [num_users=1] = call_function[target=torch._C._nn.linear](args = (%elu_5, %_leapp_lifted_18, %_leapp_lifted_19), kwargs = {})
+    %_to_copy_2 : [num_users=2] = call_method[target=to](args = (%linear_7,), kwargs = {dtype: torch.float32, device: cuda:0, copy: True})
+    %view_22 : [num_users=1] = call_method[target=view](args = (%_to_copy_2, [-1]), kwargs = {})
+    %view_23 : [num_users=1] = call_method[target=view](args = (%input_36, [-1]), kwargs = {})
+    %index_put_1 : [num_users=1] = call_function[target=torch.index_put](args = (%view_23, [%_leapp_lifted_20], %view_22), kwargs = {})
+    %view_24 : [num_users=1] = call_method[target=view](args = (%index_put_1, [1, 23]), kwargs = {})
+    %copy_2 : [num_users=1] = call_function[target=torch.ops.aten.copy](args = (%input_36, %view_24), kwargs = {})
+    %empty_strided_3 : [num_users=1] = call_function[target=torch.empty_strided](args = ([1, 23], [23, 1]), kwargs = {dtype: torch.float32, device: cuda:0, pin_memory: False})
+    %copy_3 : [num_users=1] = call_function[target=torch.ops.aten.copy](args = (%empty_strided_3, %_to_copy_2), kwargs = {})
+    %mul_7 : [num_users=1] = call_function[target=torch.mul](args = (%copy_3, 0.25), kwargs = {})
+    %empty_strided_4 : [num_users=1] = call_function[target=torch.empty_strided](args = ([1, 23], [23, 1]), kwargs = {dtype: torch.float32, device: cuda:0, pin_memory: False})
+    %copy_4 : [num_users=2] = call_function[target=torch.ops.aten.copy](args = (%empty_strided_4, %mul_7), kwargs = {})
+    %add_17 : [num_users=1] = call_function[target=torch.add](args = (%copy_4, %_leapp_lifted_21), kwargs = {})
+    %copy_5 : [num_users=1] = call_function[target=torch.ops.aten.copy](args = (%copy_4, %add_17), kwargs = {})
+    %clone_17 : [num_users=1] = call_function[target=torch.clone](args = (%copy_5,), kwargs = {})
+    return (clone_17, where_7, add_9, where_8, add_11, where_9, add_12, where_10, add_13, where_11, add_14, copy_2, where_12, add_15, where_13, add_16, _leapp_lifted_22, _leapp_lifted_23)
+[DEBUG]: Graph module inputs: ['robot_root_ang_vel_b', 'h_proprio_history_base_ang_vel', 'h_proprio_history_base_ang_vel_num_pushes', 'robot_root_quat_w', 'h_proprio_history_projected_gravity', 'h_proprio_history_projected_gravity_num_pushes', 'base_velocity', 'h_proprio_history_velocity_commands', 'h_proprio_history_velocity_commands_num_pushes', 'robot_joint_pos', 'h_proprio_history_joint_pos', 'h_proprio_history_joint_pos_num_pushes', 'robot_joint_vel', 'h_proprio_history_joint_vel', 'h_proprio_history_joint_vel_num_pushes', 'last_action', 'h_proprio_history_actions', 'h_proprio_history_actions_num_pushes', 'depth_camera_output_distance_to_image_plane', 'frames_depth_depth', 'frames_depth_depth_num_pushes']
+[DEBUG]: Graph module outputs: ['joint_pos', 'h_proprio_history_base_ang_vel', 'h_proprio_history_base_ang_vel_num_pushes', 'h_proprio_history_projected_gravity', 'h_proprio_history_projected_gravity_num_pushes', 'h_proprio_history_velocity_commands', 'h_proprio_history_velocity_commands_num_pushes', 'h_proprio_history_joint_pos', 'h_proprio_history_joint_pos_num_pushes', 'h_proprio_history_joint_vel', 'h_proprio_history_joint_vel_num_pushes', 'last_action', 'h_proprio_history_actions', 'h_proprio_history_actions_num_pushes', 'frames_depth_depth', 'frames_depth_depth_num_pushes', 'joint_pos_kp_gains', 'joint_pos_kd_gains']
+[DEBUG]: while tracing for VelocityTask-Velocity-Rough-G1-Depth-Student detected method_descriptor or builtin_function_or_method stride but failed to find equivalent torch function. downstream _rewrite_method_descriptors should handle this by converting to call_method
+[DEBUG]: while tracing for VelocityTask-Velocity-Rough-G1-Depth-Student detected method_descriptor or builtin_function_or_method data_ptr but failed to find equivalent torch function. downstream _rewrite_method_descriptors should handle this by converting to call_method
+[DEBUG]: while tracing for VelocityTask-Velocity-Rough-G1-Depth-Student detected method_descriptor or builtin_function_or_method untyped_storage but failed to find equivalent torch function. downstream _rewrite_method_descriptors should handle this by converting to call_method
+[DEBUG]: while tracing for VelocityTask-Velocity-Rough-G1-Depth-Student detected method_descriptor or builtin_function_or_method stride but failed to find equivalent torch function. downstream _rewrite_method_descriptors should handle this by converting to call_method
+[DEBUG]: while tracing for VelocityTask-Velocity-Rough-G1-Depth-Student detected method_descriptor or builtin_function_or_method data_ptr but failed to find equivalent torch function. downstream _rewrite_method_descriptors should handle this by converting to call_method
+[DEBUG]: while tracing for VelocityTask-Velocity-Rough-G1-Depth-Student detected method_descriptor or builtin_function_or_method untyped_storage but failed to find equivalent torch function. downstream _rewrite_method_descriptors should handle this by converting to call_method
+[DEBUG]: while tracing for VelocityTask-Velocity-Rough-G1-Depth-Student detected method_descriptor or builtin_function_or_method stride but failed to find equivalent torch function. downstream _rewrite_method_descriptors should handle this by converting to call_method
+[DEBUG]: while tracing for VelocityTask-Velocity-Rough-G1-Depth-Student detected method_descriptor or builtin_function_or_method data_ptr but failed to find equivalent torch function. downstream _rewrite_method_descriptors should handle this by converting to call_method
+[DEBUG]: while tracing for VelocityTask-Velocity-Rough-G1-Depth-Student detected method_descriptor or builtin_function_or_method untyped_storage but failed to find equivalent torch function. downstream _rewrite_method_descriptors should handle this by converting to call_method
+[DEBUG]: while tracing for VelocityTask-Velocity-Rough-G1-Depth-Student detected method_descriptor or builtin_function_or_method stride but failed to find equivalent torch function. downstream _rewrite_method_descriptors should handle this by converting to call_method
+[DEBUG]: while tracing for VelocityTask-Velocity-Rough-G1-Depth-Student detected method_descriptor or builtin_function_or_method data_ptr but failed to find equivalent torch function. downstream _rewrite_method_descriptors should handle this by converting to call_method
+[DEBUG]: while tracing for VelocityTask-Velocity-Rough-G1-Depth-Student detected method_descriptor or builtin_function_or_method untyped_storage but failed to find equivalent torch function. downstream _rewrite_method_descriptors should handle this by converting to call_method
+[DEBUG]: while tracing for VelocityTask-Velocity-Rough-G1-Depth-Student detected method_descriptor or builtin_function_or_method stride but failed to find equivalent torch function. downstream _rewrite_method_descriptors should handle this by converting to call_method
+[DEBUG]: while tracing for VelocityTask-Velocity-Rough-G1-Depth-Student detected method_descriptor or builtin_function_or_method data_ptr but failed to find equivalent torch function. downstream _rewrite_method_descriptors should handle this by converting to call_method
+[DEBUG]: while tracing for VelocityTask-Velocity-Rough-G1-Depth-Student detected method_descriptor or builtin_function_or_method untyped_storage but failed to find equivalent torch function. downstream _rewrite_method_descriptors should handle this by converting to call_method
+[DEBUG]: while tracing for VelocityTask-Velocity-Rough-G1-Depth-Student detected method_descriptor or builtin_function_or_method stride but failed to find equivalent torch function. downstream _rewrite_method_descriptors should handle this by converting to call_method
+[DEBUG]: while tracing for VelocityTask-Velocity-Rough-G1-Depth-Student detected method_descriptor or builtin_function_or_method data_ptr but failed to find equivalent torch function. downstream _rewrite_method_descriptors should handle this by converting to call_method
+[DEBUG]: while tracing for VelocityTask-Velocity-Rough-G1-Depth-Student detected method_descriptor or builtin_function_or_method untyped_storage but failed to find equivalent torch function. downstream _rewrite_method_descriptors should handle this by converting to call_method
+[DEBUG]: while tracing for VelocityTask-Velocity-Rough-G1-Depth-Student detected method_descriptor or builtin_function_or_method stride but failed to find equivalent torch function. downstream _rewrite_method_descriptors should handle this by converting to call_method
+[DEBUG]: while tracing for VelocityTask-Velocity-Rough-G1-Depth-Student detected method_descriptor or builtin_function_or_method data_ptr but failed to find equivalent torch function. downstream _rewrite_method_descriptors should handle this by converting to call_method
+[DEBUG]: while tracing for VelocityTask-Velocity-Rough-G1-Depth-Student detected method_descriptor or builtin_function_or_method untyped_storage but failed to find equivalent torch function. downstream _rewrite_method_descriptors should handle this by converting to call_method
+[DEBUG]: while tracing for VelocityTask-Velocity-Rough-G1-Depth-Student detected method_descriptor or builtin_function_or_method stride but failed to find equivalent torch function. downstream _rewrite_method_descriptors should handle this by converting to call_method
+[DEBUG]: while tracing for VelocityTask-Velocity-Rough-G1-Depth-Student detected method_descriptor or builtin_function_or_method data_ptr but failed to find equivalent torch function. downstream _rewrite_method_descriptors should handle this by converting to call_method
+[DEBUG]: while tracing for VelocityTask-Velocity-Rough-G1-Depth-Student detected method_descriptor or builtin_function_or_method untyped_storage but failed to find equivalent torch function. downstream _rewrite_method_descriptors should handle this by converting to call_method
+[DEBUG]: while tracing for VelocityTask-Velocity-Rough-G1-Depth-Student detected method_descriptor or builtin_function_or_method stride but failed to find equivalent torch function. downstream _rewrite_method_descriptors should handle this by converting to call_method
+[DEBUG]: while tracing for VelocityTask-Velocity-Rough-G1-Depth-Student detected method_descriptor or builtin_function_or_method data_ptr but failed to find equivalent torch function. downstream _rewrite_method_descriptors should handle this by converting to call_method
+[DEBUG]: while tracing for VelocityTask-Velocity-Rough-G1-Depth-Student detected method_descriptor or builtin_function_or_method untyped_storage but failed to find equivalent torch function. downstream _rewrite_method_descriptors should handle this by converting to call_method
+[DEBUG]: while tracing for VelocityTask-Velocity-Rough-G1-Depth-Student detected method_descriptor or builtin_function_or_method stride but failed to find equivalent torch function. downstream _rewrite_method_descriptors should handle this by converting to call_method
+[DEBUG]: while tracing for VelocityTask-Velocity-Rough-G1-Depth-Student detected method_descriptor or builtin_function_or_method data_ptr but failed to find equivalent torch function. downstream _rewrite_method_descriptors should handle this by converting to call_method
+[DEBUG]: while tracing for VelocityTask-Velocity-Rough-G1-Depth-Student detected method_descriptor or builtin_function_or_method untyped_storage but failed to find equivalent torch function. downstream _rewrite_method_descriptors should handle this by converting to call_method
+[DEBUG]: while tracing for VelocityTask-Velocity-Rough-G1-Depth-Student detected method_descriptor or builtin_function_or_method stride but failed to find equivalent torch function. downstream _rewrite_method_descriptors should handle this by converting to call_method
+[DEBUG]: while tracing for VelocityTask-Velocity-Rough-G1-Depth-Student detected method_descriptor or builtin_function_or_method data_ptr but failed to find equivalent torch function. downstream _rewrite_method_descriptors should handle this by converting to call_method
+[DEBUG]: while tracing for VelocityTask-Velocity-Rough-G1-Depth-Student detected method_descriptor or builtin_function_or_method untyped_storage but failed to find equivalent torch function. downstream _rewrite_method_descriptors should handle this by converting to call_method
+[DEBUG]: while tracing for VelocityTask-Velocity-Rough-G1-Depth-Student detected method_descriptor or builtin_function_or_method stride but failed to find equivalent torch function. downstream _rewrite_method_descriptors should handle this by converting to call_method
+[DEBUG]: while tracing for VelocityTask-Velocity-Rough-G1-Depth-Student detected method_descriptor or builtin_function_or_method data_ptr but failed to find equivalent torch function. downstream _rewrite_method_descriptors should handle this by converting to call_method
+[DEBUG]: while tracing for VelocityTask-Velocity-Rough-G1-Depth-Student detected method_descriptor or builtin_function_or_method untyped_storage but failed to find equivalent torch function. downstream _rewrite_method_descriptors should handle this by converting to call_method
+[DEBUG]: while tracing for VelocityTask-Velocity-Rough-G1-Depth-Student detected method_descriptor or builtin_function_or_method stride but failed to find equivalent torch function. downstream _rewrite_method_descriptors should handle this by converting to call_method
+[DEBUG]: while tracing for VelocityTask-Velocity-Rough-G1-Depth-Student detected method_descriptor or builtin_function_or_method data_ptr but failed to find equivalent torch function. downstream _rewrite_method_descriptors should handle this by converting to call_method
+[DEBUG]: while tracing for VelocityTask-Velocity-Rough-G1-Depth-Student detected method_descriptor or builtin_function_or_method untyped_storage but failed to find equivalent torch function. downstream _rewrite_method_descriptors should handle this by converting to call_method
+[DEBUG]: while tracing for VelocityTask-Velocity-Rough-G1-Depth-Student detected method_descriptor or builtin_function_or_method stride but failed to find equivalent torch function. downstream _rewrite_method_descriptors should handle this by converting to call_method
+[DEBUG]: while tracing for VelocityTask-Velocity-Rough-G1-Depth-Student detected method_descriptor or builtin_function_or_method data_ptr but failed to find equivalent torch function. downstream _rewrite_method_descriptors should handle this by converting to call_method
+[DEBUG]: while tracing for VelocityTask-Velocity-Rough-G1-Depth-Student detected method_descriptor or builtin_function_or_method untyped_storage but failed to find equivalent torch function. downstream _rewrite_method_descriptors should handle this by converting to call_method
+[DEBUG]: while tracing for VelocityTask-Velocity-Rough-G1-Depth-Student detected method_descriptor or builtin_function_or_method stride but failed to find equivalent torch function. downstream _rewrite_method_descriptors should handle this by converting to call_method
+[DEBUG]: while tracing for VelocityTask-Velocity-Rough-G1-Depth-Student detected method_descriptor or builtin_function_or_method data_ptr but failed to find equivalent torch function. downstream _rewrite_method_descriptors should handle this by converting to call_method
+[DEBUG]: while tracing for VelocityTask-Velocity-Rough-G1-Depth-Student detected method_descriptor or builtin_function_or_method untyped_storage but failed to find equivalent torch function. downstream _rewrite_method_descriptors should handle this by converting to call_method
+[DEBUG]: while tracing for VelocityTask-Velocity-Rough-G1-Depth-Student detected method_descriptor or builtin_function_or_method stride but failed to find equivalent torch function. downstream _rewrite_method_descriptors should handle this by converting to call_method
+[DEBUG]: while tracing for VelocityTask-Velocity-Rough-G1-Depth-Student detected method_descriptor or builtin_function_or_method data_ptr but failed to find equivalent torch function. downstream _rewrite_method_descriptors should handle this by converting to call_method
+[DEBUG]: while tracing for VelocityTask-Velocity-Rough-G1-Depth-Student detected method_descriptor or builtin_function_or_method untyped_storage but failed to find equivalent torch function. downstream _rewrite_method_descriptors should handle this by converting to call_method
+[DEBUG]: while tracing for VelocityTask-Velocity-Rough-G1-Depth-Student detected method_descriptor or builtin_function_or_method stride but failed to find equivalent torch function. downstream _rewrite_method_descriptors should handle this by converting to call_method
+[DEBUG]: while tracing for VelocityTask-Velocity-Rough-G1-Depth-Student detected method_descriptor or builtin_function_or_method data_ptr but failed to find equivalent torch function. downstream _rewrite_method_descriptors should handle this by converting to call_method
+[DEBUG]: while tracing for VelocityTask-Velocity-Rough-G1-Depth-Student detected method_descriptor or builtin_function_or_method untyped_storage but failed to find equivalent torch function. downstream _rewrite_method_descriptors should handle this by converting to call_method
+[DEBUG]: while tracing for VelocityTask-Velocity-Rough-G1-Depth-Student detected method_descriptor or builtin_function_or_method stride but failed to find equivalent torch function. downstream _rewrite_method_descriptors should handle this by converting to call_method
+[DEBUG]: while tracing for VelocityTask-Velocity-Rough-G1-Depth-Student detected method_descriptor or builtin_function_or_method data_ptr but failed to find equivalent torch function. downstream _rewrite_method_descriptors should handle this by converting to call_method
+[DEBUG]: while tracing for VelocityTask-Velocity-Rough-G1-Depth-Student detected method_descriptor or builtin_function_or_method untyped_storage but failed to find equivalent torch function. downstream _rewrite_method_descriptors should handle this by converting to call_method
+[DEBUG]: while tracing for VelocityTask-Velocity-Rough-G1-Depth-Student detected method_descriptor or builtin_function_or_method stride but failed to find equivalent torch function. downstream _rewrite_method_descriptors should handle this by converting to call_method
+[DEBUG]: while tracing for VelocityTask-Velocity-Rough-G1-Depth-Student detected method_descriptor or builtin_function_or_method data_ptr but failed to find equivalent torch function. downstream _rewrite_method_descriptors should handle this by converting to call_method
+[DEBUG]: while tracing for VelocityTask-Velocity-Rough-G1-Depth-Student detected method_descriptor or builtin_function_or_method untyped_storage but failed to find equivalent torch function. downstream _rewrite_method_descriptors should handle this by converting to call_method
+[SECTION]: Discovered 1 nodes
+
+[SECTION]: Compiling VelocityTask-Velocity-Rough-G1-Depth-Student
+
+[INFO]: [VelocityTask-Velocity-Rough-G1-Depth-Student] Renaming overlapping ONNX input/output names: ['frames_depth_depth', 'frames_depth_depth_num_pushes', 'h_proprio_history_actions', 'h_proprio_history_actions_num_pushes', 'h_proprio_history_base_ang_vel', 'h_proprio_history_base_ang_vel_num_pushes', 'h_proprio_history_joint_pos', 'h_proprio_history_joint_pos_num_pushes', 'h_proprio_history_joint_vel', 'h_proprio_history_joint_vel_num_pushes', 'h_proprio_history_projected_gravity', 'h_proprio_history_projected_gravity_num_pushes', 'h_proprio_history_velocity_commands', 'h_proprio_history_velocity_commands_num_pushes', 'last_action']
+[DEBUG]: changing input name from frames_depth_depth to frames_depth_depth_in for model VelocityTask-Velocity-Rough-G1-Depth-Student
+[DEBUG]: changing output name from frames_depth_depth to frames_depth_depth_out for model VelocityTask-Velocity-Rough-G1-Depth-Student
+[DEBUG]: changing input name from frames_depth_depth_num_pushes to frames_depth_depth_num_pushes_in for model VelocityTask-Velocity-Rough-G1-Depth-Student
+[DEBUG]: changing output name from frames_depth_depth_num_pushes to frames_depth_depth_num_pushes_out for model VelocityTask-Velocity-Rough-G1-Depth-Student
+[DEBUG]: changing input name from h_proprio_history_actions to h_proprio_history_actions_in for model VelocityTask-Velocity-Rough-G1-Depth-Student
+[DEBUG]: changing output name from h_proprio_history_actions to h_proprio_history_actions_out for model VelocityTask-Velocity-Rough-G1-Depth-Student
+[DEBUG]: changing input name from h_proprio_history_actions_num_pushes to h_proprio_history_actions_num_pushes_in for model VelocityTask-Velocity-Rough-G1-Depth-Student
+[DEBUG]: changing output name from h_proprio_history_actions_num_pushes to h_proprio_history_actions_num_pushes_out for model VelocityTask-Velocity-Rough-G1-Depth-Student
+[DEBUG]: changing input name from h_proprio_history_base_ang_vel to h_proprio_history_base_ang_vel_in for model VelocityTask-Velocity-Rough-G1-Depth-Student
+[DEBUG]: changing output name from h_proprio_history_base_ang_vel to h_proprio_history_base_ang_vel_out for model VelocityTask-Velocity-Rough-G1-Depth-Student
+[DEBUG]: changing input name from h_proprio_history_base_ang_vel_num_pushes to h_proprio_history_base_ang_vel_num_pushes_in for model VelocityTask-Velocity-Rough-G1-Depth-Student
+[DEBUG]: changing output name from h_proprio_history_base_ang_vel_num_pushes to h_proprio_history_base_ang_vel_num_pushes_out for model VelocityTask-Velocity-Rough-G1-Depth-Student
+[DEBUG]: changing input name from h_proprio_history_joint_pos to h_proprio_history_joint_pos_in for model VelocityTask-Velocity-Rough-G1-Depth-Student
+[DEBUG]: changing output name from h_proprio_history_joint_pos to h_proprio_history_joint_pos_out for model VelocityTask-Velocity-Rough-G1-Depth-Student
+[DEBUG]: changing input name from h_proprio_history_joint_pos_num_pushes to h_proprio_history_joint_pos_num_pushes_in for model VelocityTask-Velocity-Rough-G1-Depth-Student
+[DEBUG]: changing output name from h_proprio_history_joint_pos_num_pushes to h_proprio_history_joint_pos_num_pushes_out for model VelocityTask-Velocity-Rough-G1-Depth-Student
+[DEBUG]: changing input name from h_proprio_history_joint_vel to h_proprio_history_joint_vel_in for model VelocityTask-Velocity-Rough-G1-Depth-Student
+[DEBUG]: changing output name from h_proprio_history_joint_vel to h_proprio_history_joint_vel_out for model VelocityTask-Velocity-Rough-G1-Depth-Student
+[DEBUG]: changing input name from h_proprio_history_joint_vel_num_pushes to h_proprio_history_joint_vel_num_pushes_in for model VelocityTask-Velocity-Rough-G1-Depth-Student
+[DEBUG]: changing output name from h_proprio_history_joint_vel_num_pushes to h_proprio_history_joint_vel_num_pushes_out for model VelocityTask-Velocity-Rough-G1-Depth-Student
+[DEBUG]: changing input name from h_proprio_history_projected_gravity to h_proprio_history_projected_gravity_in for model VelocityTask-Velocity-Rough-G1-Depth-Student
+[DEBUG]: changing output name from h_proprio_history_projected_gravity to h_proprio_history_projected_gravity_out for model VelocityTask-Velocity-Rough-G1-Depth-Student
+[DEBUG]: changing input name from h_proprio_history_projected_gravity_num_pushes to h_proprio_history_projected_gravity_num_pushes_in for model VelocityTask-Velocity-Rough-G1-Depth-Student
+[DEBUG]: changing output name from h_proprio_history_projected_gravity_num_pushes to h_proprio_history_projected_gravity_num_pushes_out for model VelocityTask-Velocity-Rough-G1-Depth-Student
+[DEBUG]: changing input name from h_proprio_history_velocity_commands to h_proprio_history_velocity_commands_in for model VelocityTask-Velocity-Rough-G1-Depth-Student
+[DEBUG]: changing output name from h_proprio_history_velocity_commands to h_proprio_history_velocity_commands_out for model VelocityTask-Velocity-Rough-G1-Depth-Student
+[DEBUG]: changing input name from h_proprio_history_velocity_commands_num_pushes to h_proprio_history_velocity_commands_num_pushes_in for model VelocityTask-Velocity-Rough-G1-Depth-Student
+[DEBUG]: changing output name from h_proprio_history_velocity_commands_num_pushes to h_proprio_history_velocity_commands_num_pushes_out for model VelocityTask-Velocity-Rough-G1-Depth-Student
+[DEBUG]: changing input name from last_action to last_action_in for model VelocityTask-Velocity-Rough-G1-Depth-Student
+[DEBUG]: changing output name from last_action to last_action_out for model VelocityTask-Velocity-Rough-G1-Depth-Student
+[INFO]: Success
+
+[SECTION]: Processing Node Connections Using Traced Output Ports
+
+[INFO]: Found state feedback connection: VelocityTask-Velocity-Rough-G1-Depth-Student/h_proprio_history_base_ang_vel_out  -> VelocityTask-Velocity-Rough-G1-Depth-Student/h_proprio_history_base_ang_vel_in
+[INFO]: Found state feedback connection: VelocityTask-Velocity-Rough-G1-Depth-Student/h_proprio_history_base_ang_vel_num_pushes_out  -> VelocityTask-Velocity-Rough-G1-Depth-Student/h_proprio_history_base_ang_vel_num_pushes_in
+[INFO]: Found state feedback connection: VelocityTask-Velocity-Rough-G1-Depth-Student/h_proprio_history_projected_gravity_out  -> VelocityTask-Velocity-Rough-G1-Depth-Student/h_proprio_history_projected_gravity_in
+[INFO]: Found state feedback connection: VelocityTask-Velocity-Rough-G1-Depth-Student/h_proprio_history_projected_gravity_num_pushes_out  -> VelocityTask-Velocity-Rough-G1-Depth-Student/h_proprio_history_projected_gravity_num_pushes_in
+[INFO]: Found state feedback connection: VelocityTask-Velocity-Rough-G1-Depth-Student/h_proprio_history_velocity_commands_out  -> VelocityTask-Velocity-Rough-G1-Depth-Student/h_proprio_history_velocity_commands_in
+[INFO]: Found state feedback connection: VelocityTask-Velocity-Rough-G1-Depth-Student/h_proprio_history_velocity_commands_num_pushes_out  -> VelocityTask-Velocity-Rough-G1-Depth-Student/h_proprio_history_velocity_commands_num_pushes_in
+[INFO]: Found state feedback connection: VelocityTask-Velocity-Rough-G1-Depth-Student/h_proprio_history_joint_pos_out  -> VelocityTask-Velocity-Rough-G1-Depth-Student/h_proprio_history_joint_pos_in
+[INFO]: Found state feedback connection: VelocityTask-Velocity-Rough-G1-Depth-Student/h_proprio_history_joint_pos_num_pushes_out  -> VelocityTask-Velocity-Rough-G1-Depth-Student/h_proprio_history_joint_pos_num_pushes_in
+[INFO]: Found state feedback connection: VelocityTask-Velocity-Rough-G1-Depth-Student/h_proprio_history_joint_vel_out  -> VelocityTask-Velocity-Rough-G1-Depth-Student/h_proprio_history_joint_vel_in
+[INFO]: Found state feedback connection: VelocityTask-Velocity-Rough-G1-Depth-Student/h_proprio_history_joint_vel_num_pushes_out  -> VelocityTask-Velocity-Rough-G1-Depth-Student/h_proprio_history_joint_vel_num_pushes_in
+[INFO]: Found state feedback connection: VelocityTask-Velocity-Rough-G1-Depth-Student/last_action_out  -> VelocityTask-Velocity-Rough-G1-Depth-Student/last_action_in
+[INFO]: Found state feedback connection: VelocityTask-Velocity-Rough-G1-Depth-Student/h_proprio_history_actions_out  -> VelocityTask-Velocity-Rough-G1-Depth-Student/h_proprio_history_actions_in
+[INFO]: Found state feedback connection: VelocityTask-Velocity-Rough-G1-Depth-Student/h_proprio_history_actions_num_pushes_out  -> VelocityTask-Velocity-Rough-G1-Depth-Student/h_proprio_history_actions_num_pushes_in
+[INFO]: Found state feedback connection: VelocityTask-Velocity-Rough-G1-Depth-Student/frames_depth_depth_out  -> VelocityTask-Velocity-Rough-G1-Depth-Student/frames_depth_depth_in
+[INFO]: Found state feedback connection: VelocityTask-Velocity-Rough-G1-Depth-Student/frames_depth_depth_num_pushes_out  -> VelocityTask-Velocity-Rough-G1-Depth-Student/frames_depth_depth_num_pushes_in
+[SECTION]: Discovering graph inputs and outputs
+
+[INFO]: Discovered 6 graph inputs
+[INFO]: Discovered 3 graph outputs
+[SECTION]: Validating connection compatibility
+
+[INFO]: Saving feedback initial values to C:\Users\395\OneDrive\Downloads\log\g1_rough_depth_student\2026-12-23_13-16-26\VelocityTask-Velocity-Rough-G1-Depth-Student\VelocityTask-Velocity-Rough-G1-Depth-Student_initial_values.safetensors
+[SECTION]: Saving 1 models to C:\Users\395\OneDrive\Downloads\log\g1_rough_depth_student\2026-12-23_13-16-26\VelocityTask-Velocity-Rough-G1-Depth-Student
+
+[INFO]: Saving VelocityTask-Velocity-Rough-G1-Depth-Student
+[INFO]: Success
+
+[SECTION]: Compiling graph parameters for 1 nodes
+
+[INFO]: Compiling parameters for VelocityTask-Velocity-Rough-G1-Depth-Student
+[INFO]: Graph visualization saved as: C:\Users\395\OneDrive\Downloads\log\g1_rough_depth_student\2026-12-23_13-16-26\VelocityTask-Velocity-Rough-G1-Depth-Student\VelocityTask-Velocity-Rough-G1-Depth-Student.png
+[SECTION]: Graph Statistics
+
+[INFO]: - Computation nodes: 1
+[INFO]: - Dangling inputs: 6
+[INFO]: - Dangling outputs: 3
+[INFO]: - Internal connections: 15
+[INFO]: - Total edges: 24
+[SYSTEM]: LEAPP export artifacts saved:
+Export directory: C:\Users\395\OneDrive\Downloads\log\g1_rough_depth_student\2026-12-23_13-16-26\VelocityTask-Velocity-Rough-G1-Depth-Student
+Graph YAML: C:\Users\395\OneDrive\Downloads\log\g1_rough_depth_student\2026-12-23_13-16-26\VelocityTask-Velocity-Rough-G1-Depth-Student\VelocityTask-Velocity-Rough-G1-Depth-Student.yaml
+Models:
+- VelocityTask-Velocity-Rough-G1-Depth-Student: C:\Users\395\OneDrive\Downloads\log\g1_rough_depth_student\2026-12-23_13-16-26\VelocityTask-Velocity-Rough-G1-Depth-Student\VelocityTask-Velocity-Rough-G1-Depth-Student.onnx
+[SECTION]: Validating 1 models
+
+[INFO]: Validating VelocityTask-Velocity-Rough-G1-Depth-Student...
+[WARNING]: CUDA execution provider not available. Falling back to CPU.
+[INFO]:   [PASS] VelocityTask-Velocity-Rough-G1-Depth-Student passed validation (5 examples)
+[SECTION]: Validation Summary
+
+[INFO]:   Passed: 1/1

@@ -70,7 +70,7 @@ class G1RoughTeacherEnvCfgv1(G1RoughTeacherEnvCfg):
         )
         self.rewards.undesired_contacts = RewTerm(
             func=mdp.undesired_contacts,
-            weight=-1.0,
+            weight=-0.1,
             params={"sensor_cfg": SceneEntityCfg("contact_forces", body_names=["^(?!.*_ankle_roll_link).*"]), "threshold": 1.0},
         )
 
